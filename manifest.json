@@ -3,8 +3,8 @@
     "branch": "main",
     "raw_base": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/",
     "jsdelivr_base": "https://cdn.jsdelivr.net/gh/zhang7410852-ctrl/fangkainanvyao@main/",
-    "generated": "2026-11-29",
-    "total": 406,
+    "generated": "2026-12-01",
+    "total": 456,
     "characters": {
         "苏九棠": {
             "slug": "sjt",
@@ -2511,6 +2511,315 @@
                     "file": "ysy-cg-16.png",
                     "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/ysy-cg-16.png",
                     "size": 3366775
+                }
+            ]
+        },
+        "三花娘娘": {
+            "slug": "shn",
+            "portrait": [
+                {
+                    "index": 1,
+                    "file": "shn-portrait-01.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-01.png",
+                    "size": 3163908
+                },
+                {
+                    "index": 2,
+                    "file": "shn-portrait-02.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-02.png",
+                    "size": 3113096
+                },
+                {
+                    "index": 3,
+                    "file": "shn-portrait-03.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-03.png",
+                    "size": 3195348
+                },
+                {
+                    "index": 4,
+                    "file": "shn-portrait-04.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-04.png",
+                    "size": 3155736
+                },
+                {
+                    "index": 5,
+                    "file": "shn-portrait-05.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-05.png",
+                    "size": 3387483
+                },
+                {
+                    "index": 6,
+                    "file": "shn-portrait-06.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-06.png",
+                    "size": 3349435
+                },
+                {
+                    "index": 7,
+                    "file": "shn-portrait-07.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-07.png",
+                    "size": 2451635
+                },
+                {
+                    "index": 8,
+                    "file": "shn-portrait-08.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-08.png",
+                    "size": 2312955
+                },
+                {
+                    "index": 9,
+                    "file": "shn-portrait-09.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-09.png",
+                    "size": 2429985
+                },
+                {
+                    "index": 10,
+                    "file": "shn-portrait-10.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-portrait-10.png",
+                    "size": 3940533
+                }
+            ],
+            "nsfw": [
+                {
+                    "index": 1,
+                    "file": "shn-nsfw-01.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-01.png",
+                    "size": 2083383
+                },
+                {
+                    "index": 2,
+                    "file": "shn-nsfw-02.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-02.png",
+                    "size": 2126383
+                },
+                {
+                    "index": 3,
+                    "file": "shn-nsfw-03.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-03.png",
+                    "size": 2113398
+                },
+                {
+                    "index": 4,
+                    "file": "shn-nsfw-04.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-04.png",
+                    "size": 2160213
+                },
+                {
+                    "index": 5,
+                    "file": "shn-nsfw-05.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-05.png",
+                    "size": 2350430
+                },
+                {
+                    "index": 6,
+                    "file": "shn-nsfw-06.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-06.png",
+                    "size": 2115198
+                },
+                {
+                    "index": 7,
+                    "file": "shn-nsfw-07.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-07.png",
+                    "size": 2084865
+                },
+                {
+                    "index": 8,
+                    "file": "shn-nsfw-08.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-08.png",
+                    "size": 2059387
+                },
+                {
+                    "index": 9,
+                    "file": "shn-nsfw-09.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-09.png",
+                    "size": 2878102
+                },
+                {
+                    "index": 10,
+                    "file": "shn-nsfw-10.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-10.png",
+                    "size": 2176682
+                },
+                {
+                    "index": 11,
+                    "file": "shn-nsfw-11.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-11.png",
+                    "size": 2212604
+                },
+                {
+                    "index": 12,
+                    "file": "shn-nsfw-12.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-12.png",
+                    "size": 2201859
+                },
+                {
+                    "index": 13,
+                    "file": "shn-nsfw-13.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-13.png",
+                    "size": 2202677
+                },
+                {
+                    "index": 14,
+                    "file": "shn-nsfw-14.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-14.png",
+                    "size": 2075772
+                },
+                {
+                    "index": 15,
+                    "file": "shn-nsfw-15.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-15.png",
+                    "size": 3133509
+                },
+                {
+                    "index": 16,
+                    "file": "shn-nsfw-16.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-16.png",
+                    "size": 2033215
+                },
+                {
+                    "index": 17,
+                    "file": "shn-nsfw-17.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-17.png",
+                    "size": 2096842
+                },
+                {
+                    "index": 18,
+                    "file": "shn-nsfw-18.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-18.png",
+                    "size": 2211911
+                },
+                {
+                    "index": 19,
+                    "file": "shn-nsfw-19.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-19.png",
+                    "size": 2092156
+                },
+                {
+                    "index": 20,
+                    "file": "shn-nsfw-20.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-20.png",
+                    "size": 2032353
+                },
+                {
+                    "index": 21,
+                    "file": "shn-nsfw-21.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-21.png",
+                    "size": 3075658
+                },
+                {
+                    "index": 22,
+                    "file": "shn-nsfw-22.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-22.png",
+                    "size": 2261060
+                },
+                {
+                    "index": 23,
+                    "file": "shn-nsfw-23.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-23.png",
+                    "size": 2190235
+                },
+                {
+                    "index": 24,
+                    "file": "shn-nsfw-24.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-nsfw-24.png",
+                    "size": 2196658
+                }
+            ],
+            "cg": [
+                {
+                    "index": 1,
+                    "file": "shn-cg-01.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-01.png",
+                    "size": 2320701
+                },
+                {
+                    "index": 2,
+                    "file": "shn-cg-02.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-02.png",
+                    "size": 2448401
+                },
+                {
+                    "index": 3,
+                    "file": "shn-cg-03.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-03.png",
+                    "size": 2443496
+                },
+                {
+                    "index": 4,
+                    "file": "shn-cg-04.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-04.png",
+                    "size": 2239510
+                },
+                {
+                    "index": 5,
+                    "file": "shn-cg-05.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-05.png",
+                    "size": 2300331
+                },
+                {
+                    "index": 6,
+                    "file": "shn-cg-06.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-06.png",
+                    "size": 2199109
+                },
+                {
+                    "index": 7,
+                    "file": "shn-cg-07.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-07.png",
+                    "size": 2128578
+                },
+                {
+                    "index": 8,
+                    "file": "shn-cg-08.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-08.png",
+                    "size": 2329718
+                },
+                {
+                    "index": 9,
+                    "file": "shn-cg-09.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-09.png",
+                    "size": 2448823
+                },
+                {
+                    "index": 10,
+                    "file": "shn-cg-10.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-10.png",
+                    "size": 2281199
+                },
+                {
+                    "index": 11,
+                    "file": "shn-cg-11.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-11.png",
+                    "size": 2331784
+                },
+                {
+                    "index": 12,
+                    "file": "shn-cg-12.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-12.png",
+                    "size": 2437702
+                },
+                {
+                    "index": 13,
+                    "file": "shn-cg-13.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-13.png",
+                    "size": 2385724
+                },
+                {
+                    "index": 14,
+                    "file": "shn-cg-14.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-14.png",
+                    "size": 2402312
+                },
+                {
+                    "index": 15,
+                    "file": "shn-cg-15.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-15.png",
+                    "size": 2087009
+                },
+                {
+                    "index": 16,
+                    "file": "shn-cg-16.png",
+                    "url": "https://raw.githubusercontent.com/zhang7410852-ctrl/fangkainanvyao/main/shn-cg-16.png",
+                    "size": 2107628
                 }
             ]
         }
